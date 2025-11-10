@@ -1,0 +1,23 @@
+Lipid Substrates
+Cer1P,1
+DG,238
+LPC,2
+LPI,16
+O_DG,2
+O_PC,1
+PG,49
+PS,1
+SM,6
+TG,227
+------
+Lipid Products
+Cer,7
+DG,227
+LPG,49
+LPS,1
+O_LPC,1
+O_PE,2
+PC,4
+PE,6
+PI,16
+TG,230
