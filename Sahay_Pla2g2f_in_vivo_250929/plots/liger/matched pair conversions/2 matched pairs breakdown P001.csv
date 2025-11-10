@@ -1,0 +1,15 @@
+Lipid Substrates
+DG,3
+LPC,3
+PA,1
+PC,4
+PE,4
+TG,4
+------
+Lipid Products
+DG,4
+LPC,3
+LPE,3
+PC,4
+PS,2
+TG,3

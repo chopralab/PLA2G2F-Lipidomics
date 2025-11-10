@@ -1,0 +1,26 @@
+Lipid Substrates
+Cer,1
+DG,8
+LPC,2
+LPE,8
+LPS,1
+O_PE,1
+PA,1
+PC,6
+PE,5
+PS,2
+SM,1
+TG,6
+------
+Lipid Products
+Cer,1
+DG,6
+LPC,6
+LPE,3
+P_PE,1
+PA,1
+PC,3
+PE,11
+PS,3
+SM,1
+TG,6
